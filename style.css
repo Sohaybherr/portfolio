@@ -564,9 +564,7 @@
     }
 
     .project-chip {
-      position: absolute;
-      top: 0.75rem;
-      right: 0.75rem;
+      align-self: flex-start;
       padding: 0.15rem 0.55rem;
       border-radius: 999px;
       font-size: 0.7rem;
@@ -607,7 +605,8 @@
     }
 
     .project-links {
-      margin-top: 0.5rem;
+      margin-top: auto;
+      padding-top: 0.6rem;
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem;
@@ -817,4 +816,42 @@
 .to-top-btn:hover {
   transform: translateY(-4px);
   box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+}
+
+/* Project catalogue and source access */
+section[id] {
+  scroll-margin-top: 7rem;
+}
+
+.projects-note {
+  margin-bottom: 1.25rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.projects-note a {
+  color: #93c5fd;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.project-card-featured {
+  border-color: rgba(129, 140, 248, 0.65);
+}
+
+body.light .projects-note {
+  color: #374151;
+}
+
+body.light .projects-note a {
+  color: #4338ca;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #818cf8;
+  outline-offset: 4px;
 }

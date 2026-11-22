@@ -4,9 +4,10 @@
   <meta charset="UTF-8" />
   <title>Sohayb | Portfolio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Sohayb, computer engineering student in Morocco. Explore projects in Python, machine learning, web development, Java, and systems." />
 <!-- Social Media Preview -->
 <meta property="og:title" content="Sohayb | Portfolio" />
-<meta property="og:description" content="AI & Systems · Developer · Portfolio" />
+<meta property="og:description" content="Python, Machine Learning & Web Development · Projects by Sohayb" />
 <meta property="og:image" content="https://sohaybherr.github.io/portfolio/Stray.jpg" />
 <meta property="og:url" content="https://sohaybherr.github.io/portfolio/" />
 <meta property="og:type" content="website" />
@@ -15,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image" />
   <!-- Google Font (optional) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="icon" type="image/png" href="./img/icon.webp"/>
+  <link rel="icon" type="image/webp" href="./img/icon.webp"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
@@ -72,6 +73,7 @@
         <div class="hero-tags">
           <span class="hero-tag">Machine Learning</span>
           <span class="hero-tag">Data & Python</span>
+          <span class="hero-tag">React & Node.js</span>
           <span class="hero-tag">Java · C/C++</span>
           <span class="hero-tag">Linux & Networking</span>
           <span class="hero-tag">Arduino & Low-level</span>
@@ -183,10 +185,10 @@
             experiments).
           </p>
           <p>
-            I’ve already worked on projects like housing price prediction,
-            weather classification, automata minimisation in C, network
-            configurations using VirtualBox & Linux, and Arduino for embedded
-            logic.
+            My projects include a Python weather forecast client, a football
+            dashboard built with React and Express, housing price prediction,
+            weather classification, and automata minimisation in C. I also
+            explore Linux networking and Arduino through practical exercises.
           </p>
           <p>
             I'm actively looking for opportunities (internships, remote work,
@@ -248,7 +250,8 @@
             <span class="pill"><strong>VirtualBox</strong> · labs (NAT, Host-only, etc.)</span>
             <span class="pill"><strong>Git / GitHub</strong></span>
             <span class="pill"><strong>Arduino</strong> · simple circuits & C++</span>
-            <span class="pill"><strong>Web basics</strong> · HTML, CSS, JS</span>
+            <span class="pill"><strong>Web development</strong> · HTML, CSS, JavaScript, React</span>
+            <span class="pill"><strong>Backend & APIs</strong> · Node.js, Express, PostgreSQL</span>
           </div>
 
           <h3 style="font-size:0.98rem; margin-bottom:0.4rem;">Academic</h3>
@@ -284,12 +287,47 @@
           <h2 class="section-title">Hands-on work</h2>
         </div>
         <p class="section-subtitle">
-          A selection of projects mixing machine learning, systems, and
-          programming. Some are academic, others are personal experiments.
+          Selected applications and academic work in software development,
+          machine learning, and systems, with source documentation and
+          implementation details.
         </p>
       </div>
 
+      <p class="projects-note">
+        Some source repositories are private and require GitHub access.
+        <a href="#contact">Contact me to request access or discuss the implementation.</a>
+      </p>
       <div class="projects-grid">
+        <article class="project-card project-card-featured">
+          <span class="project-chip">API Integration</span>
+          <h3 class="project-title">Weather Forecast Client</h3>
+          <div class="project-role">Python · Geocoding · HTTP APIs</div>
+          <p class="project-desc">A command-line application that resolves city names into coordinates and retrieves forecast timestamps, temperatures, conditions, and wind speeds. Uses environment-based configuration, request validation, and six isolated tests.</p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>OpenWeatherMap</span>
+            <span>Requests</span>
+            <span>unittest</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Sohaybherr/weather-forecast" target="_blank" rel="noopener noreferrer">Source &amp; README (private)</a>
+          </div>
+        </article>
+        <article class="project-card project-card-featured">
+          <span class="project-chip">Full-stack Development</span>
+          <h3 class="project-title">375Scores Football Dashboard</h3>
+          <div class="project-role">React · Express · PostgreSQL</div>
+          <p class="project-desc">A football information application with views for matches, teams, players, competitions, and news. A React interface communicates with an Express REST API backed by PostgreSQL. This academic implementation requires a compatible local database.</p>
+          <div class="project-tech">
+            <span>React</span>
+            <span>Vite</span>
+            <span>Node.js</span>
+            <span>PostgreSQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Sohaybherr/local-projects/tree/main/375scores" target="_blank" rel="noopener noreferrer">Project &amp; README (private)</a>
+          </div>
+        </article>
         <!-- Project 1 -->
         <article class="project-card">
           <span class="project-chip">Machine Learning</span>
@@ -309,7 +347,7 @@
           </div>
           <div class="project-links">
             <!-- change to your real GitHub repo link -->
-            <a href="#" target="_blank" rel="noreferrer">Code (GitHub)</a>
+            <a href="https://github.com/Sohaybherr/local-projects/blob/main/scientific-python/RegreMod.py" target="_blank" rel="noopener noreferrer">Source (private)</a>
           </div>
         </article>
 
@@ -330,7 +368,7 @@
             <span>Data preprocessing</span>
           </div>
           <div class="project-links">
-            <a href="#" target="_blank" rel="noreferrer">Notebook</a>
+            <a href="https://github.com/Sohaybherr/local-projects/blob/main/scientific-python/ClassMod.py" target="_blank" rel="noopener noreferrer">Python source (private)</a>
           </div>
         </article>
 
@@ -350,7 +388,7 @@
             <span>Algorithms</span>
           </div>
           <div class="project-links">
-            <a href="#" target="_blank" rel="noreferrer">Source code</a>
+            <a href="https://github.com/Sohaybherr/local-projects/tree/main/compiler-lab" target="_blank" rel="noopener noreferrer">Source &amp; methodology (private)</a>
           </div>
         </article>
 
@@ -360,9 +398,10 @@
           <h3 class="project-title">Course & Student Management (Java OOP)</h3>
           <div class="project-role">Object-Oriented Design</div>
           <p class="project-desc">
-            Designed a small system with classes for students, instructors,
-            courses and sections, practicing OOP principles, constructors,
-            inheritance, and methods like custom <code>afficher()</code>.
+            Developed Java domain classes for students, instructors, courses,
+            sections, and time slots. The project explores object-oriented
+            modelling and scheduling utilities; its application entry points
+            remain under development.
           </p>
           <div class="project-tech">
             <span>Java</span>
@@ -370,7 +409,7 @@
             <span>UML-style design</span>
           </div>
           <div class="project-links">
-            <a href="#" target="_blank" rel="noreferrer">Java project</a>
+            <a href="https://github.com/Sohaybherr/local-projects/tree/main/university-scheduler" target="_blank" rel="noopener noreferrer">Domain model (private)</a>
           </div>
         </article>
 
@@ -391,7 +430,7 @@
             <span>IP & routing basics</span>
           </div>
           <div class="project-links">
-            <a href="#" target="_blank" rel="noreferrer">Lab notes</a>
+            <a href="#contact">Discuss this lab</a>
           </div>
         </article>
 
@@ -411,7 +450,7 @@
             <span>Digital I/O</span>
           </div>
           <div class="project-links">
-            <a href="#" target="_blank" rel="noreferrer">Sketch</a>
+            <a href="https://github.com/Sohaybherr/local-projects/tree/main/traffic-light-controller" target="_blank" rel="noopener noreferrer">Sketch &amp; README (private)</a>
           </div>
         </article>
         <article class="project-card">
@@ -459,6 +498,22 @@
             <a href="https://sohaybherr.github.io/MyLinks/" target="_blank" rel="noreferrer">Live demo</a>
           </div>
         </article>
+        <article class="project-card">
+          <span class="project-chip">Academic Collection</span>
+          <h3 class="project-title">Programming Projects &amp; Exercises</h3>
+          <div class="project-role">14 projects · Algorithms · Software design</div>
+          <p class="project-desc">A documented collection of practical work in graph search, Prolog, Java OOP, XML, PHP, web scraping, scientific Python, and linear programming. Each project includes objectives, methodology, execution instructions, and limitations.</p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Java</span>
+            <span>C</span>
+            <span>Prolog</span>
+            <span>PHP</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Sohaybherr/local-projects" target="_blank" rel="noopener noreferrer">Browse collection (private)</a>
+          </div>
+        </article>
       </div>
     </section>
             <!-- Project 7 : 2FA-for-begginers -->
@@ -495,7 +550,7 @@
               <span class="lang-level">Good reading & technical understanding</span>
             </li>
             <li>
-              <span class="lang-name">Deutsh</span>
+              <span class="lang-name">German</span>
               <span class="lang-level">good reading & speaking for casual conversations</span>
             </li>
           </ul>
@@ -520,13 +575,6 @@
             </div>
           </div>
 
-          <div class="contact-row">
-            <div class="contact-label">LinkedIn</div>
-            <div class="contact-value">
-              <!-- optional: add your LinkedIn -->
-              <a href="#" target="_blank" rel="noreferrer">still not having one</a>
-            </div>
-          </div>
 
           <p style="margin-top:0.8rem; font-size:0.84rem; color:var(--muted);">
             Feel free to reach out for internship opportunities, remote
@@ -542,7 +590,7 @@
       <span>Made with HTML, CSS & JavaScript.</span>
     </footer>
   </main>
-<button id="toTopBtn" class="to-top-btn">↑</button>
+<button id="toTopBtn" class="to-top-btn" aria-label="Back to top">↑</button>
   <script src="script.js"></script>
 </body>
 </html>
