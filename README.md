@@ -1,4 +1,4 @@
-﻿# Sohayb Aboudar — Portfolio
+# Sohayb Aboudar — Portfolio
 
 A buildless, responsive portfolio for English-taught Master's applications in AI, Data Science and Computer Science. The existing HTML/CSS/JavaScript framework and GitHub Pages deployment setup are retained.
 
@@ -47,4 +47,8 @@ This is a static site with no production compilation step. Project database inte
 
 Live URL: https://sohaybherr.github.io/portfolio/
 
-The review update is pushed to `portfolio-masters-review`, keeping `main` and the existing Pages setup intact. Publish only after approval of the preview, by merging the reviewed changes into the configured publishing branch. The existing workflow runs on pushes to `main`; repository Pages settings have not been changed.
+The approved update is published by pushing `main`. The existing workflow and repository Pages settings are preserved.
+
+## Preserved earlier work
+
+The featured projects are followed by a separate catalogue retaining the previous 375Scores snapshot, housing regression, DFA minimisation, Java scheduling model, networking lab, Arduino exercise, 2FA prototype, MyLinks page and academic collection. The skills section also retains Linux/networking, C++, Arduino, academic foundations and practical habits from the earlier portfolio. The networking lab is attributed to the earlier portfolio because no public source archive is available. The 2FA description follows the actual client-supplied-code implementation rather than the README’s unsupported TOTP claim.
