@@ -1,36 +1,50 @@
-# Sohayb — Personal Portfolio
+﻿# Sohayb Aboudar — Portfolio
 
-A responsive portfolio presenting my computer engineering interests, technical skills, applications, and academic projects.
+A buildless, responsive portfolio for English-taught Master's applications in AI, Data Science and Computer Science. The existing HTML/CSS/JavaScript framework and GitHub Pages deployment setup are retained.
 
-## Project Highlights
+## Preview
 
-- **Weather Forecast Client:** Python geocoding and forecast retrieval, environment-based API configuration, and isolated tests.
-- **375Scores:** React frontend and Express/PostgreSQL API for football information.
-- **Academic collection:** fourteen projects and exercises in algorithms, machine learning, Java, formal languages, web development, scientific computing, and embedded control.
-
-The portfolio also presents existing work in networking, authentication, and frontend development. Private source repositories are explicitly labelled; visitors can request access through the contact section.
-
-## Implementation
-
-| File | Purpose |
-| --- | --- |
-| `index.html` | Profile, skills, project catalogue, and contact details |
-| `style.css` | Responsive layout and dark/light presentation |
-| `script.js` | Theme preference, smooth scrolling, and back-to-top control |
-| `img/` | Profile image and favicon |
-
-## Local Preview
-
-No build step or package installation is required.
+From the parent directory (`Documents`), run:
 
 ```sh
 python -m http.server 8000
 ```
 
-Open `http://localhost:8000`. The page uses a Google Fonts stylesheet with local system-font fallbacks.
+Open `http://localhost:8000/portfolio/`. This also checks the production `/portfolio/` path. No installation or build command is needed. All rendered assets and fonts are local; the social-sharing image is not downloaded during ordinary page rendering.
+
+## Content and evidence
+
+Profile, education and language qualifications come from the supplied brief. No graduation year, thesis, employment, awards or quantitative project results are inferred.
+
+Public repository source and documentation reviewed on 4 December 2026:
+
+- [XTR90](https://github.com/Sohaybherr/XTR90): README, frontend dependencies/routes, Express application, team model and repository tree. Implemented source is distinguished from a validated deployment. Prediction and machine learning remain future work.
+- [WeatherAUS script](https://github.com/Sohaybherr/local-projects/blob/main/scientific-python/ClassMod.py): five features, stratified 80/20 split, scaling/logistic regression and separate train/test accuracy outputs. No data or reproduced scores were available. The case study identifies pre-split imputation leakage and evaluation improvements.
+- [AI algorithms](https://github.com/Sohaybherr/local-projects/tree/main/ai-algorithms): graph-search procedures in `ex1.py` and Prolog exercises. Unfinished Prolog work is explicitly acknowledged.
+- [Weather client](https://github.com/Sohaybherr/weather-forecast): source, README and isolated test descriptions. Forecast retrieval is distinguished from model training.
+
+Diagrams illustrate source architecture/workflows, not measured results or live application screenshots. Java/C skills are also supported by the existing documented university-scheduler/compiler coursework. The personal-project versus coursework labels and individual contribution descriptions should be confirmed by Sohayb, especially if collaborators contributed to XTRA90.
+
+No suitable public CV exists in this checkout, so no download action is shown. No certificate scans, transcripts or other application documents are published. The pre-existing untracked PNG is preserved as a repository asset and is not loaded by the page.
+
+## Validation
+
+Checked locally with headless Chrome via Playwright:
+
+- Responsive layout at 320, 375, 390, 768, 1024 and 1440 pixels; no horizontal overflow.
+- Navigation anchors, unique IDs and stylesheet/script/favicon responses under `/portfolio/`.
+- Case-study links, native keyboard expansion and direct case-study fragments.
+- Theme switching and persistence after reload; disabled-storage operations are guarded.
+- Reduced-motion scroll behavior and keyboard skip navigation.
+- Content and native case studies with JavaScript disabled.
+- No browser JavaScript errors; `node --check script.js` passed.
+- All five distinct external project/profile links returned HTTP 200.
+- Desktop dark/light and mobile light screenshots visually reviewed.
+
+This is a static site with no production compilation step. Project database integration, weather-model metrics and external API behaviour were not evaluated as part of the portfolio update.
 
 ## Publication
 
-The site is hosted on GitHub Pages. The current repository configuration publishes through the branch-based Pages build. A GitHub Actions workflow is also included as an alternative; using it requires selecting GitHub Actions as the Pages source in the repository settings.
+Live URL: https://sohaybherr.github.io/portfolio/
 
-Portfolio: https://sohaybherr.github.io/portfolio/
+The review update is pushed to `portfolio-masters-review`, keeping `main` and the existing Pages setup intact. Publish only after approval of the preview, by merging the reviewed changes into the configured publishing branch. The existing workflow runs on pushes to `main`; repository Pages settings have not been changed.

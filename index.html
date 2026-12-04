@@ -1,596 +1,750 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <title>Sohayb | Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Sohayb, computer engineering student in Morocco. Explore projects in Python, machine learning, web development, Java, and systems." />
-<!-- Social Media Preview -->
-<meta property="og:title" content="Sohayb | Portfolio" />
-<meta property="og:description" content="Python, Machine Learning & Web Development · Projects by Sohayb" />
-<meta property="og:image" content="https://sohaybherr.github.io/portfolio/Stray.jpg" />
-<meta property="og:url" content="https://sohaybherr.github.io/portfolio/" />
-<meta property="og:type" content="website" />
-
-<!-- For WhatsApp High Quality -->
-<meta name="twitter:card" content="summary_large_image" />
-  <!-- Google Font (optional) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="icon" type="image/webp" href="./img/icon.webp"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  >
-
- <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header>
-    <nav class="nav">
-      <div class="logo">
-        <div class="logo-img"><img src="./img/Stray.jpg" alt="bombo"></div>
-        <div>
-          <div class="logo-text-main">Sohayb</div>
-          <div class="logo-text-sub">AI & Systems · Student</div>
-        </div>
-      </div>
-
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="#contact" class="nav-cta">Hire / Stage</a>
-      </div>
-
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        ☾
-      </button>
-    </nav>
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width,initial-scale=1" name="viewport">
+  <title>
+   Sohayb Aboudar | Computer Science Graduate & Aspiring AI Engineer
+  </title>
+  <meta content="Sohayb Aboudar, Computer Science graduate in F&egrave;s, Morocco. Selected work in full-stack software, machine learning and search algorithms." name="description">
+  <link href="https://sohaybherr.github.io/portfolio/" rel="canonical">
+  <meta content="Sohayb Aboudar | Computer Science & AI" property="og:title">
+  <meta content="Software projects, machine-learning experiments and the foundations behind my path toward AI engineering." property="og:description">
+  <meta content="website" property="og:type">
+  <meta content="https://sohaybherr.github.io/portfolio/" property="og:url">
+  <meta content="https://sohaybherr.github.io/portfolio/img/social-preview.png" property="og:image">
+  <meta content="Sohayb Aboudar &mdash; Computer Science Graduate | Aspiring AI Engineer" property="og:image:alt">
+  <meta content="summary_large_image" name="twitter:card">
+  <meta content="#101b27" name="theme-color">
+  <link href="img/monogram.svg" rel="icon" type="image/svg+xml">
+  <link href="style.css" rel="stylesheet">
+  <script defer src="script.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to content
+  </a>
+  <header class="site-header">
+   <nav aria-label="Main navigation" class="wrap nav">
+    <a aria-label="Sohayb Aboudar, home" class="brand" href="#home">
+     <span aria-hidden="true" class="monogram">
+      SA
+      <span>
+       .
+      </span>
+     </span>
+     <span>
+      Sohayb Aboudar
+     </span>
+    </a>
+    <div class="nav-links">
+     <a href="#about">
+      About
+     </a>
+     <a href="#projects">
+      Projects
+     </a>
+     <a href="#skills">
+      Skills
+     </a>
+     <a href="#education">
+      Education
+     </a>
+     <a href="#contact">
+      Contact
+     </a>
+    </div>
+    <button aria-label="Switch to light theme" class="theme-toggle" hidden id="themeToggle" type="button">
+     Light theme
+    </button>
+   </nav>
   </header>
-
-  <main class="page">
-    <!-- Hero -->
-    <section class="hero" id="top">
-      <div>
-        <div class="hero-intro-pill">
-          <span class="hero-intro-dot"></span>
-          Open to internships · Stage PFE / été
-        </div>
-
-        <h1 class="hero-title">
-          Hey, I'm <span>Sohayb</span> — CS student into AI, ML & systems.
-        </h1>
-
-        <p class="hero-subtitle">
-          Étudiant en <strong>génie informatique (3<sup>ème</sup> année)</strong> passionné
-          par l'<strong>intelligence artificielle</strong>, le <strong>machine learning</strong>,
-          les <strong>réseaux</strong> (VirtualBox, SSH, Linux) et le développement logiciel
-          (Java, C/C++, Python). J'aime construire des projets concrets et apprendre en pratiquant.
-        </p>
-
-        <div class="hero-tags">
-          <span class="hero-tag">Machine Learning</span>
-          <span class="hero-tag">Data & Python</span>
-          <span class="hero-tag">React & Node.js</span>
-          <span class="hero-tag">Java · C/C++</span>
-          <span class="hero-tag">Linux & Networking</span>
-          <span class="hero-tag">Arduino & Low-level</span>
-        </div>
-
-        <div class="hero-actions">
-          <button class="btn-primary" data-scroll="#projects">
-            View projects
-            <span>↘</span>
-          </button>
-
-          <button class="btn-ghost" data-scroll="#contact">
-            Contact me · Stage
-          </button>
-
-          <div class="hero-secondary-text">
-            <span>Based in Morocco</span> · remote-friendly
-          </div>
-        </div>
-      </div>
-
-      <aside class="hero-card">
-        <div class="hero-card-orbit"></div>
-        <div class="hero-card-inner">
-          <div class="badge-row">
-            <div class="badge-soft">
-              <strong>3<sup>ème</sup> année</strong>&nbsp; · Génie info
-            </div>
-            <div class="badge-soft">
-              Focus: <strong>AI & Networking</strong>
-            </div>
-          </div>
-
-          <div class="hero-card-title">
-            Profile snapshot — <span>student · builder · learner</span>
-          </div>
-
-          <div class="hero-stat-grid">
-            <div class="hero-stat">
-              <div class="hero-stat-label">Core stack</div>
-              <div class="hero-stat-value">Python · Java · C/C++</div>
-              <div class="hero-stat-sub">
-                ML, OOP, algorithms, automata
-              </div>
-            </div>
-
-            <div class="hero-stat">
-              <div class="hero-stat-label">Systems</div>
-              <div class="hero-stat-value">Linux · Networking</div>
-              <div class="hero-stat-sub">
-                VirtualBox, SSH, IP, routing basics
-              </div>
-            </div>
-
-            <div class="hero-stat">
-              <div class="hero-stat-label">ML projects</div>
-              <div class="hero-stat-value">Supervised ML</div>
-              <div class="hero-stat-sub">
-                Regression & classification on real datasets
-              </div>
-            </div>
-
-            <div class="hero-stat">
-              <div class="hero-stat-label">Soft skills</div>
-              <div class="hero-stat-value">Curious & autodidact</div>
-              <div class="hero-stat-sub">
-                Loves deep dives, experiments & debugging
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-timeline">
-            <div class="hero-timeline-title">
-              <span class="hero-timeline-dot"></span>
-              Current focus
-            </div>
-            <p>
-              Consolidating my foundations in ML (regression, classification,
-              neural networks), improving networking skills (Linux, VirtualBox,
-              SSH) and building small but real-world projects that I can deploy
-              and maintain.
-            </p>
-          </div>
-        </div>
-      </aside>
-    </section>
-
-    <!-- About -->
-    <section id="about">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">About</div>
-          <h2 class="section-title">Who I am</h2>
-        </div>
-        <p class="section-subtitle">
-          I like to understand things from the ground up: from how packets move
-          in a network, to how an ML model learns from data, to how memory is
-          managed in C/C++.
-        </p>
-      </div>
-
-      <div class="about-grid">
-        <div class="about-card">
-          <p>
-            I'm a <strong>computer engineering student</strong> currently in my
-            3<sup>rd</sup> year of <em>génie informatique</em>. I enjoy mixing
-            <strong>theory</strong> (automata, optimisation linéaire, math)
-            with <strong>practice</strong> (ML models, network labs, system
-            experiments).
-          </p>
-          <p>
-            My projects include a Python weather forecast client, a football
-            dashboard built with React and Express, housing price prediction,
-            weather classification, and automata minimisation in C. I also
-            explore Linux networking and Arduino through practical exercises.
-          </p>
-          <p>
-            I'm actively looking for opportunities (internships, remote work,
-            collaborations) where I can learn from experienced engineers and
-            ship useful things.
-          </p>
-        </div>
-
-        <div class="about-meta">
-          <div>
-            <div class="meta-item-label">Name</div>
-            <div class="meta-item-value">Sohayb <!-- change to full name --></div>
-          </div>
-          <div>
-            <div class="meta-item-label">Location</div>
-            <div class="meta-item-value">Morocco</div>
-          </div>
-          <div>
-            <div class="meta-item-label">Status</div>
-            <div class="meta-item-value">
-              3rd year Computer Engineering student
-            </div>
-          </div>
-          <div>
-            <div class="meta-item-label">Focus areas</div>
-            <div class="meta-item-value">
-              Machine Learning, Systems, Networking, Java/C++ dev
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">Skills</div>
-          <h2 class="section-title">What I work with</h2>
-        </div>
-        <p class="section-subtitle">
-          A mix of programming languages, ML tools, and systems knowledge.
-          Always learning and improving through projects & coursework.
-        </p>
-      </div>
-
-      <div class="about-grid">
-        <div class="about-card">
-          <h3 style="font-size:0.98rem; margin-bottom:0.7rem;">Technical</h3>
-          <div class="pill-grid" style="margin-bottom:0.8rem;">
-            <span class="pill"><strong>Python</strong> · data & ML</span>
-            <span class="pill"><strong>Java</strong> · OOP, projects</span>
-            <span class="pill"><strong>C / C++</strong> · low-level, automata</span>
-            <span class="pill"><strong>Machine Learning</strong> · regression & classification</span>
-            <span class="pill"><strong>Data analysis</strong> · pandas, basic viz</span>
-            <span class="pill"><strong>SQL</strong> · basic queries</span>
-            <span class="pill"><strong>Linux / Ubuntu</strong> · CLI, tooling</span>
-            <span class="pill"><strong>Networking</strong> · IP, routing basics, SSH</span>
-            <span class="pill"><strong>VirtualBox</strong> · labs (NAT, Host-only, etc.)</span>
-            <span class="pill"><strong>Git / GitHub</strong></span>
-            <span class="pill"><strong>Arduino</strong> · simple circuits & C++</span>
-            <span class="pill"><strong>Web development</strong> · HTML, CSS, JavaScript, React</span>
-            <span class="pill"><strong>Backend & APIs</strong> · Node.js, Express, PostgreSQL</span>
-          </div>
-
-          <h3 style="font-size:0.98rem; margin-bottom:0.4rem;">Academic</h3>
-          <div class="pill-grid">
-            <span class="pill"><strong>Automata & languages</strong></span>
-            <span class="pill"><strong>Linear programming</strong></span>
-            <span class="pill"><strong>Discrete math</strong></span>
-            <span class="pill"><strong>OOP / Design basics</strong></span>
-          </div>
-        </div>
-
-        <div class="about-card">
-          <h3 style="font-size:0.98rem; margin-bottom:0.7rem;">Soft skills</h3>
-          <ul style="font-size:0.86rem;list-style:disc; padding-left:1.1rem;">
-            <li>Curious and self-learner (YouTube, docs, experiments).</li>
-            <li>Comfortable debugging and reading logs / error messages.</li>
-            <li>Explains technical concepts simply (in FR/AR/EN).</li>
-            <li>Can work alone or with a small team on projects.</li>
-          </ul>
-          <p style="font-size:0.84rem; ; margin-top:0.9rem;">
-            I like to document what I’m learning (notes, mini-PDFs, code
-            comments) so that I can reuse and share it later.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">Projects</div>
-          <h2 class="section-title">Hands-on work</h2>
-        </div>
-        <p class="section-subtitle">
-          Selected applications and academic work in software development,
-          machine learning, and systems, with source documentation and
-          implementation details.
-        </p>
-      </div>
-
-      <p class="projects-note">
-        Some source repositories are private and require GitHub access.
-        <a href="#contact">Contact me to request access or discuss the implementation.</a>
+  <main class="wrap" id="main">
+   <section aria-labelledby="headline" class="hero" id="home">
+    <div>
+     <p class="eyebrow">
+      F&egrave;s, Morocco &middot; Software & machine learning
+     </p>
+     <p class="hero-name">
+      Hi, I&rsquo;m Sohayb.
+     </p>
+     <h1 id="headline">
+      Computer Science Graduate
+      <span class="divider">
+       |
+      </span>
+      <span class="accent">
+       Aspiring AI Engineer
+      </span>
+     </h1>
+     <p class="intro">
+      I build software to understand how it works, from a football data platform to small machine-learning experiments. I want to bring that practical experience into AI engineering, with a stronger grounding in how models learn and how to evaluate them.
+     </p>
+     <div class="actions">
+      <a class="button primary" href="#projects">
+       View Projects
+      </a>
+      <a class="button" href="https://github.com/Sohaybherr">
+       GitHub
+      </a>
+      <a class="text-link" href="mailto:sohaybaboudar@gmail.com">
+       Get in touch
+      </a>
+     </div>
+    </div>
+    <aside aria-label="Academic direction" class="focus-card">
+     <span class="small-label">
+      Where I&rsquo;m heading
+     </span>
+     <h2>
+      From working software
+      <br>
+      to learning systems.
+     </h2>
+     <div class="focus-line">
+      <span>
+       Foundation
+      </span>
+      <strong>
+       Computer Science
+      </strong>
+     </div>
+     <div class="focus-line">
+      <span>
+       Practice
+      </span>
+      <strong>
+       Web apps & data
+      </strong>
+     </div>
+     <div class="focus-line">
+      <span>
+       Direction
+      </span>
+      <strong>
+       AI engineering
+      </strong>
+     </div>
+     <p>
+      Preparing for English-taught Master&rsquo;s study in Artificial Intelligence, Data Science or Computer Science in Germany.
+     </p>
+    </aside>
+   </section>
+   <section aria-labelledby="about-title" class="section about-grid" id="about">
+    <div>
+     <p class="eyebrow">
+      About
+     </p>
+     <h2 id="about-title">
+      A practical starting point.
+      <br>
+      A lot left to explore.
+     </h2>
+    </div>
+    <div class="prose">
+     <p>
+      I&rsquo;m Sohayb Aboudar, a Computer Science graduate from the Faculty of Sciences and Techniques at Universit&eacute; Sidi Mohamed Ben Abdellah in F&egrave;s. My Licence in G&eacute;nie Informatique gave me a foundation to connect programming, algorithms and databases through coursework and projects.
+     </p>
+     <p>
+      Working on web applications has made me interested in the path data takes: how it is collected, represented and made useful. My machine-learning exercises are an early step toward understanding the next part of that path&mdash;learning from data, testing assumptions and recognising the limits of a result.
+     </p>
+     <p>
+      I&rsquo;m looking to deepen those foundations through graduate study and keep developing practical software alongside them.
+     </p>
+    </div>
+   </section>
+   <section aria-labelledby="projects-title" class="section" id="projects">
+    <div class="section-heading">
+     <div>
+      <p class="eyebrow">
+       Selected work
       </p>
-      <div class="projects-grid">
-        <article class="project-card project-card-featured">
-          <span class="project-chip">API Integration</span>
-          <h3 class="project-title">Weather Forecast Client</h3>
-          <div class="project-role">Python · Geocoding · HTTP APIs</div>
-          <p class="project-desc">A command-line application that resolves city names into coordinates and retrieves forecast timestamps, temperatures, conditions, and wind speeds. Uses environment-based configuration, request validation, and six isolated tests.</p>
-          <div class="project-tech">
-            <span>Python</span>
-            <span>OpenWeatherMap</span>
-            <span>Requests</span>
-            <span>unittest</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Sohaybherr/weather-forecast" target="_blank" rel="noopener noreferrer">Source &amp; README (private)</a>
-          </div>
-        </article>
-        <article class="project-card project-card-featured">
-          <span class="project-chip">Full-stack Development</span>
-          <h3 class="project-title">375Scores Football Dashboard</h3>
-          <div class="project-role">React · Express · PostgreSQL</div>
-          <p class="project-desc">A football information application with views for matches, teams, players, competitions, and news. A React interface communicates with an Express REST API backed by PostgreSQL. This academic implementation requires a compatible local database.</p>
-          <div class="project-tech">
-            <span>React</span>
-            <span>Vite</span>
-            <span>Node.js</span>
-            <span>PostgreSQL</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Sohaybherr/local-projects/tree/main/375scores" target="_blank" rel="noopener noreferrer">Project &amp; README (private)</a>
-          </div>
-        </article>
-        <!-- Project 1 -->
-        <article class="project-card">
-          <span class="project-chip">Machine Learning</span>
-          <h3 class="project-title">California Housing Price Prediction</h3>
-          <div class="project-role">Python · Regression</div>
-          <p class="project-desc">
-            Built a regression model on the California housing dataset with
-            feature engineering (e.g. rooms per household, bedrooms per room)
-            to predict median house values and analyse the impact of different
-            features.
-          </p>
-          <div class="project-tech">
-            <span>Python</span>
-            <span>pandas</span>
-            <span>scikit-learn</span>
-            <span>Matplotlib</span>
-          </div>
-          <div class="project-links">
-            <!-- change to your real GitHub repo link -->
-            <a href="https://github.com/Sohaybherr/local-projects/blob/main/scientific-python/RegreMod.py" target="_blank" rel="noopener noreferrer">Source (private)</a>
-          </div>
-        </article>
-
-        <!-- Project 2 -->
-        <article class="project-card">
-          <span class="project-chip">Classification</span>
-          <h3 class="project-title">WeatherAUS Rain Prediction</h3>
-          <div class="project-role">Logistic Regression · ML pipeline</div>
-          <p class="project-desc">
-            Trained a binary classifier to predict whether it will rain
-            tomorrow using the WeatherAUS dataset. Worked on cleaning data,
-            encoding categories, scaling, and evaluating accuracy.
-          </p>
-          <div class="project-tech">
-            <span>Python</span>
-            <span>scikit-learn</span>
-            <span>Logistic Regression</span>
-            <span>Data preprocessing</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Sohaybherr/local-projects/blob/main/scientific-python/ClassMod.py" target="_blank" rel="noopener noreferrer">Python source (private)</a>
-          </div>
-        </article>
-
-        <!-- Project 3 -->
-        <article class="project-card">
-          <span class="project-chip">C / Automata</span>
-          <h3 class="project-title">DFA Minimization in C</h3>
-          <div class="project-role">Algorithms · Theory of computation</div>
-          <p class="project-desc">
-            Implemented a deterministic finite automaton (DFA) minimization
-            algorithm in C, including distinguishable state table, merging
-            equivalent states, and generating the minimized automaton.
-          </p>
-          <div class="project-tech">
-            <span>C</span>
-            <span>Automata theory</span>
-            <span>Algorithms</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Sohaybherr/local-projects/tree/main/compiler-lab" target="_blank" rel="noopener noreferrer">Source &amp; methodology (private)</a>
-          </div>
-        </article>
-
-        <!-- Project 4 -->
-        <article class="project-card">
-          <span class="project-chip">Java</span>
-          <h3 class="project-title">Course & Student Management (Java OOP)</h3>
-          <div class="project-role">Object-Oriented Design</div>
-          <p class="project-desc">
-            Developed Java domain classes for students, instructors, courses,
-            sections, and time slots. The project explores object-oriented
-            modelling and scheduling utilities; its application entry points
-            remain under development.
-          </p>
-          <div class="project-tech">
-            <span>Java</span>
-            <span>OOP</span>
-            <span>UML-style design</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Sohaybherr/local-projects/tree/main/university-scheduler" target="_blank" rel="noopener noreferrer">Domain model (private)</a>
-          </div>
-        </article>
-
-        <!-- Project 5 -->
-        <article class="project-card">
-          <span class="project-chip">Networking</span>
-          <h3 class="project-title">VirtualBox Linux Networking Lab</h3>
-          <div class="project-role">Linux · Virtualization</div>
-          <p class="project-desc">
-            Set up multiple Ubuntu VMs with different adapters (NAT, host-only,
-            bridged) to practice IP configuration, routing, SSH access from
-            host to guest, and basic network troubleshooting.
-          </p>
-          <div class="project-tech">
-            <span>VirtualBox</span>
-            <span>Ubuntu</span>
-            <span>SSH</span>
-            <span>IP & routing basics</span>
-          </div>
-          <div class="project-links">
-            <a href="#contact">Discuss this lab</a>
-          </div>
-        </article>
-
-        <!-- Project 6 -->
-        <article class="project-card">
-          <span class="project-chip">Embedded</span>
-          <h3 class="project-title">Arduino Traffic Light Simulation</h3>
-          <div class="project-role">Arduino · C++</div>
-          <p class="project-desc">
-            Implemented a simple traffic light sequence using LEDs and delays,
-            controlling timing and states to simulate real-world traffic light
-            behaviour.
-          </p>
-          <div class="project-tech">
-            <span>Arduino</span>
-            <span>C++</span>
-            <span>Digital I/O</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Sohaybherr/local-projects/tree/main/traffic-light-controller" target="_blank" rel="noopener noreferrer">Sketch &amp; README (private)</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <span class="project-chip">Security · Web</span>
-          <h3 class="project-title">2FA for Beginners</h3>
-          <div class="project-role">JavaScript · Python · HTML</div>
-          <p class="project-desc">
-            A small experiment to understand and implement basic two-factor
-            authentication (2FA) logic using a web page and simple scripts.
-            Good exercise to mix front-end JavaScript with Python logic and
-            see how 2FA flows work for beginners.
-          </p>
-          <div class="project-tech">
-            <span>JavaScript</span>
-            <span>Python</span>
-            <span>HTML</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Sohaybherr/2FA-for-begginers"
-               target="_blank" rel="noreferrer">
-              GitHub repo
-            </a>
-          </div>
-        </article>
-
-        <!-- Project 8 : MyLinks -->
-        <article class="project-card">
-          <span class="project-chip">Front-end</span>
-          <h3 class="project-title">My Social Links Page</h3>
-          <div class="project-role">HTML · CSS</div>
-          <p class="project-desc">
-            A simple responsive page that lists all my social media profiles
-            (GitHub, Facebook, X, Instagram). Useful as a personal link hub
-            and a practice project for clean HTML/CSS structure.
-          </p>
-          <div class="project-tech">
-            <span>HTML</span>
-            <span>CSS</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Sohaybherr/MyLinks"
-               target="_blank" rel="noreferrer">
-              GitHub repo
-            </a>
-            <a href="https://sohaybherr.github.io/MyLinks/" target="_blank" rel="noreferrer">Live demo</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <span class="project-chip">Academic Collection</span>
-          <h3 class="project-title">Programming Projects &amp; Exercises</h3>
-          <div class="project-role">14 projects · Algorithms · Software design</div>
-          <p class="project-desc">A documented collection of practical work in graph search, Prolog, Java OOP, XML, PHP, web scraping, scientific Python, and linear programming. Each project includes objectives, methodology, execution instructions, and limitations.</p>
-          <div class="project-tech">
-            <span>Python</span>
-            <span>Java</span>
-            <span>C</span>
-            <span>Prolog</span>
-            <span>PHP</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Sohaybherr/local-projects" target="_blank" rel="noopener noreferrer">Browse collection (private)</a>
-          </div>
-        </article>
+      <h2 id="projects-title">
+       Projects with the details left in.
+      </h2>
+     </div>
+     <p>
+      What I built, how it works and what still needs attention. Open a case study for implementation notes and source evidence.
+     </p>
+    </div>
+    <div class="project-grid">
+     <article class="project-card">
+      <div aria-hidden="true" class="project-visual">
+       <span class="visual-label">
+        APPLICATION ARCHITECTURE
+       </span>
+       <div class="architecture">
+        <span>
+         React client
+        </span>
+        <i>
+        </i>
+        <span>
+         Express API
+        </span>
+        <i>
+        </i>
+        <span>
+         PostgreSQL
+        </span>
+       </div>
+       <span class="visual-caption">
+        Python ingestion & synchronisation
+       </span>
       </div>
-    </section>
-            <!-- Project 7 : 2FA-for-begginers -->
-        
-
-
-    <!-- Languages + Contact -->
-    <section id="contact">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">Contact</div>
-          <h2 class="section-title">Let’s work together</h2>
-        </div>
-        <p class="section-subtitle">
-          I'm open to internships (stage), collaborations, or just a chat about
-          AI, networking, or cool technical topics.
-        </p>
+      <div class="project-body">
+       <p class="project-type">
+        Personal project &middot; Work in progress
+       </p>
+       <h3>
+        XTRA90 football platform
+       </h3>
+       <p>
+        A full-stack application bringing matches, competitions, teams and players into a shared football data interface.
+       </p>
+       <ul aria-label="Technologies" class="tags">
+        <li>
+         React / Vite
+        </li>
+        <li>
+         Express
+        </li>
+        <li>
+         PostgreSQL
+        </li>
+        <li>
+         Python
+        </li>
+       </ul>
+       <div class="project-actions">
+        <a data-open-case href="#xtra90-case">
+         Read case study
+        </a>
+        <a href="https://github.com/Sohaybherr/XTR90">
+         Repository
+        </a>
+       </div>
       </div>
-
-      <div class="two-col">
-        <div class="about-card">
-          <h3 style="font-size:0.98rem; margin-bottom:0.7rem;">Languages</h3>
-          <ul class="lang-list">
-            <li>
-              <span class="lang-name">Arabic</span>
-              <span class="lang-level">Native · Darija & Modern Standard Arabic</span>
-            </li>
-            <li>
-              <span class="lang-name">French</span>
-              <span class="lang-level">Academic & technical (courses, reports)</span>
-            </li>
-            <li>
-              <span class="lang-name">English</span>
-              <span class="lang-level">Good reading & technical understanding</span>
-            </li>
-            <li>
-              <span class="lang-name">German</span>
-              <span class="lang-level">good reading & speaking for casual conversations</span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="contact-card">
-          <div class="contact-row">
-            <div class="contact-label">Email</div>
-            <div class="contact-value">
-              <!-- change this to your real email -->
-              <a href="mailto:sohaybaboudar@gmail.com">sohaybaboudar@gmail.com</a>
-            </div>
-          </div>
-
-          <div class="contact-row">
-            <div class="contact-label">GitHub</div>
-            <div class="contact-value">
-              <!-- change this to your real GitHub -->
-              <a href="https://github.com/Sohaybherr" target="_blank" rel="noreferrer">
-              https://github.com/Sohaybherr
-              </a>
-            </div>
-          </div>
-
-
-          <p style="margin-top:0.8rem; font-size:0.84rem; color:var(--muted);">
-            Feel free to reach out for internship opportunities, remote
-            projects, or technical discussions. I’m always happy to learn
-            something new.
-          </p>
-        </div>
+     </article>
+     <article class="project-card">
+      <div aria-hidden="true" class="project-visual">
+       <span class="visual-label">
+        CLASSIFICATION WORKFLOW
+       </span>
+       <div class="pipeline">
+        <span>
+         Weather observations
+        </span>
+        <span>
+         Scale &middot; Logistic regression
+        </span>
+        <strong>
+         Rain tomorrow?
+        </strong>
+       </div>
       </div>
-    </section>
-
-    <footer>
-      <span>© <span id="year"></span> · Built by Sohayb.</span>
-      <span>Made with HTML, CSS & JavaScript.</span>
-    </footer>
+      <div class="project-body">
+       <p class="project-type">
+        Academic exercise &middot; Source reviewed
+       </p>
+       <h3>
+        WeatherAUS rain classification
+       </h3>
+       <p>
+        An introductory classification experiment using five weather features, a stratified train/test split and logistic regression.
+       </p>
+       <ul aria-label="Technologies" class="tags">
+        <li>
+         Python
+        </li>
+        <li>
+         pandas
+        </li>
+        <li>
+         scikit-learn
+        </li>
+       </ul>
+       <div class="project-actions">
+        <a data-open-case href="#weather-case">
+         Read case study
+        </a>
+        <a href="https://github.com/Sohaybherr/local-projects/blob/main/scientific-python/ClassMod.py">
+         Source code
+        </a>
+       </div>
+      </div>
+     </article>
+     <article class="project-card">
+      <div aria-hidden="true" class="project-visual">
+       <span class="visual-label">
+        GRAPH SEARCH
+       </span>
+       <div class="search-path">
+        <span>
+         Start
+        </span>
+        <b>
+         g(n) + h(n)
+        </b>
+        <span>
+         Goal
+        </span>
+       </div>
+       <span class="visual-caption">
+        Traversal &middot; Path cost &middot; Heuristics
+       </span>
+      </div>
+      <div class="project-body">
+       <p class="project-type">
+        Academic coursework &middot; Exploratory
+       </p>
+       <h3>
+        Search algorithms & Prolog
+       </h3>
+       <p>
+        Comparing ways to explore a graph, reconstruct a path and express relationships through facts and rules.
+       </p>
+       <ul aria-label="Technologies" class="tags">
+        <li>
+         Python
+        </li>
+        <li>
+         heapq
+        </li>
+        <li>
+         NetworkX
+        </li>
+        <li>
+         Prolog
+        </li>
+       </ul>
+       <div class="project-actions">
+        <a data-open-case href="#search-case">
+         Read case study
+        </a>
+        <a href="https://github.com/Sohaybherr/local-projects/tree/main/ai-algorithms">
+         Source code
+        </a>
+       </div>
+      </div>
+     </article>
+     <article class="project-card">
+      <div aria-hidden="true" class="project-visual">
+       <span class="visual-label">
+        API INTEGRATION
+       </span>
+       <div class="terminal">
+        <span>
+         $ python weather.py
+        </span>
+        <span>
+         City &rarr; Coordinates
+        </span>
+        <strong>
+         Forecast &rarr; Console
+        </strong>
+       </div>
+      </div>
+      <div class="project-body">
+       <p class="project-type">
+        Personal learning project &middot; CLI
+       </p>
+       <h3>
+        Weather forecast client
+       </h3>
+       <p>
+        A Python client that resolves a city name and retrieves forecast records from an external weather service.
+       </p>
+       <ul aria-label="Technologies" class="tags">
+        <li>
+         Python
+        </li>
+        <li>
+         Requests
+        </li>
+        <li>
+         HTTP / JSON
+        </li>
+        <li>
+         unittest
+        </li>
+       </ul>
+       <div class="project-actions">
+        <a data-open-case href="#forecast-case">
+         Read case study
+        </a>
+        <a href="https://github.com/Sohaybherr/weather-forecast">
+         Repository
+        </a>
+       </div>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section aria-labelledby="cases-title" class="section case-studies">
+    <p class="eyebrow">
+     Behind the projects
+    </p>
+    <h2 id="cases-title">
+     Approach, progress & next steps.
+    </h2>
+    <details id="xtra90-case">
+     <summary>
+      XTRA90
+      <span>
+       Full-stack development & data integration
+      </span>
+     </summary>
+     <div class="case-content">
+      <h3>
+       Objective & contribution
+      </h3>
+      <p>
+       Bring football information from different sources into one application. My work centres on the React interface, Express domain API and PostgreSQL data integration, supported by Python ingestion scripts.
+      </p>
+      <h3>
+       Implementation
+      </h3>
+      <p>
+       The repository separates client pages and API adapters from backend routes, models and SQL migrations. It includes views and modules for matches, teams, players and competitions, plus authentication, favourites, news and statistics. Python tools import and synchronise provider data; Socket.IO supports live update delivery.
+      </p>
+      <figure class="case-flow">
+       <div>
+        <span>
+         React + Vite
+        </span>
+        <span>
+         Express + Socket.IO
+        </span>
+        <span>
+         PostgreSQL
+        </span>
+       </div>
+       <figcaption>
+        Architecture diagram based on the repository. Python workflows populate the database; the client retrieves information through the backend.
+       </figcaption>
+      </figure>
+      <h3>
+       Current progress & limits
+      </h3>
+      <p>
+       These components are present in source; this portfolio update did not run the platform against a configured database or verify live data delivery. Incremental migrations require a compatible base schema. Availability depends on imported data, provider credentials and running backend services.
+      </p>
+      <h3>
+       Future work
+      </h3>
+      <p>
+       Improve reproducible database setup and end-to-end validation. Performance prediction and machine-learning integration remain future work; no trained prediction model or measured forecasting result is claimed here.
+      </p>
+      <a class="text-link" href="https://github.com/Sohaybherr/XTR90">
+       Explore implementation & setup
+      </a>
+     </div>
+    </details>
+    <details id="weather-case">
+     <summary>
+      WeatherAUS
+      <span>
+       Classification & evaluation choices
+      </span>
+     </summary>
+     <div class="case-content">
+      <h3>
+       Objective & contribution
+      </h3>
+      <p>
+       Explore whether observed weather features can classify rain on the following day. I prepared a pandas-based dataset workflow and a scikit-learn logistic-regression experiment in
+       <code>
+        ClassMod.py
+       </code>
+       .
+      </p>
+      <h3>
+       Implementation
+      </h3>
+      <p>
+       The script removes columns with less than 70% non-missing values, fills numeric gaps with medians and drops remaining incomplete rows. It encodes RainToday and RainTomorrow, then selects Humidity3pm, Pressure9am, Temp3pm, WindGustSpeed and RainToday. A stratified 80/20 split uses
+       <code>
+        random_state=42
+       </code>
+       . StandardScaler and LogisticRegression (
+       <code>
+        max_iter=1000
+       </code>
+       ) are fitted together in a pipeline.
+      </p>
+      <figure class="case-flow">
+       <div>
+        <span>
+         Five input features
+        </span>
+        <span>
+         Scaling + classifier
+        </span>
+        <span>
+         Held-out predictions
+        </span>
+       </div>
+       <figcaption>
+        Model workflow in the script. Scaling is fitted on training data, but median imputation currently happens before the split.
+       </figcaption>
+      </figure>
+      <h3>
+       Current progress & limits
+      </h3>
+      <p>
+       The code prints training accuracy and test accuracy separately. The original dataset and saved evaluation outputs are absent from the published collection, so no accuracy figure is reported here. Pre-split median imputation introduces data leakage; a random split also does not establish performance on future weather observations.
+      </p>
+      <h3>
+       Next steps
+      </h3>
+      <p>
+       Fit imputation on training data inside the pipeline, use a time-aware holdout, compare against a majority-class baseline and report precision, recall, F1 and a confusion matrix alongside accuracy.
+      </p>
+      <a class="text-link" href="https://github.com/Sohaybherr/local-projects/blob/main/scientific-python/ClassMod.py">
+       Inspect the classification script
+      </a>
+     </div>
+    </details>
+    <details id="search-case">
+     <summary>
+      AI coursework
+      <span>
+       Search procedures & declarative programming
+      </span>
+     </summary>
+     <div class="case-content">
+      <h3>
+       Objective & contribution
+      </h3>
+      <p>
+       Understand the difference between finding a path, minimising its cost and using a heuristic to guide exploration. I implemented and explored graph-search procedures in Python alongside introductory Prolog exercises.
+      </p>
+      <h3>
+       Implementation
+      </h3>
+      <p>
+       <code>
+        ex1.py
+       </code>
+       includes depth-first and breadth-first search, uniform-cost search, A* and greedy search on a small weighted graph. Parent mappings reconstruct paths; priority queues use
+       <code>
+        heapq
+       </code>
+       . NetworkX and Matplotlib visualise graphs and selected paths. Prolog files explore relations and puzzle constraints.
+      </p>
+      <h3>
+       Current progress & limits
+      </h3>
+      <p>
+       The source demonstrates the procedures on a fixed example, rather than providing a benchmark or general-purpose search library. Some Prolog files are unfinished, including the Sudoku exercise; no complete puzzle solver is claimed. Heuristic optimality and correctness across arbitrary graphs have not been established.
+      </p>
+      <h3>
+       Next steps
+      </h3>
+      <p>
+       Add correctness checks on unreachable goals and competing paths, compare expanded-node counts and check heuristic admissibility before drawing performance conclusions.
+      </p>
+      <a class="text-link" href="https://github.com/Sohaybherr/local-projects/tree/main/ai-algorithms">
+       Browse search & Prolog coursework
+      </a>
+     </div>
+    </details>
+    <details id="forecast-case">
+     <summary>
+      Forecast client
+      <span>
+       HTTP requests, configuration & failure handling
+      </span>
+     </summary>
+     <div class="case-content">
+      <h3>
+       Objective & contribution
+      </h3>
+      <p>
+       Turn a city name into readable forecast records. My Python weather exercise became a standalone command-line project; the published version separates environment configuration, retrieval and command-line handling, and includes isolated tests.
+      </p>
+      <h3>
+       Implementation
+      </h3>
+      <p>
+       The client calls OpenWeatherMap geocoding, uses the first returned coordinates and requests forecast records in metric units. It extracts timestamps, temperatures, descriptions and wind speeds from JSON. HTTPS requests use timeouts and status checks; API configuration comes from the environment.
+      </p>
+      <h3>
+       Current progress & limits
+      </h3>
+      <p>
+       The repository contains tests with simulated responses for input, configuration, HTTP failures and output. They do not establish live service availability. This client retrieves a provider&rsquo;s forecasts; it does not train a weather model. The first geocoding match may be ambiguous, and there is no caching or retry policy.
+      </p>
+      <h3>
+       Next steps
+      </h3>
+      <p>
+       Let users choose between matching cities, clarify forecast time zones and add bounded retries and cached responses.
+      </p>
+      <a class="text-link" href="https://github.com/Sohaybherr/weather-forecast">
+       Read the source & test documentation
+      </a>
+     </div>
+    </details>
+   </section>
+   <section aria-labelledby="skills-title" class="section" id="skills">
+    <div class="section-heading">
+     <div>
+      <p class="eyebrow">
+       Technical foundations
+      </p>
+      <h2 id="skills-title">
+       Tools I use to learn and build.
+      </h2>
+     </div>
+     <p>
+      Grounded in projects and coursework, with room to grow through more demanding work.
+     </p>
+    </div>
+    <div class="skills-grid">
+     <div>
+      <h3>
+       Programming
+      </h3>
+      <p>
+       Python &middot; Java &middot; C &middot; JavaScript
+      </p>
+      <span>
+       Algorithms, object-oriented modelling and Prolog coursework
+      </span>
+     </div>
+     <div>
+      <h3>
+       Machine learning
+      </h3>
+      <p>
+       pandas &middot; NumPy &middot; scikit-learn
+      </p>
+      <span>
+       Classification, regression, preprocessing and introductory evaluation
+      </span>
+     </div>
+     <div>
+      <h3>
+       Web development
+      </h3>
+      <p>
+       React &middot; Vite &middot; Node.js &middot; Express
+      </p>
+      <span>
+       HTML, CSS, HTTP APIs and client/server separation
+      </span>
+     </div>
+     <div>
+      <h3>
+       Databases & tools
+      </h3>
+      <p>
+       PostgreSQL &middot; SQL &middot; Git / GitHub
+      </p>
+      <span>
+       Relational application data and Python ingestion workflows
+      </span>
+     </div>
+    </div>
+   </section>
+   <section aria-labelledby="education-title" class="section education-grid" id="education">
+    <div>
+     <p class="eyebrow">
+      Education
+     </p>
+     <h2 id="education-title">
+      Licence in
+      <br>
+      G&eacute;nie Informatique
+     </h2>
+     <p class="institution">
+      Faculty of Sciences and Techniques
+      <br>
+      Universit&eacute; Sidi Mohamed Ben Abdellah
+      <br>
+      F&egrave;s, Morocco
+     </p>
+     <p>
+      Computer Science graduate pursuing further study in AI, Data Science and Computer Science.
+     </p>
+    </div>
+    <div class="language-panel">
+     <h3>
+      Languages
+     </h3>
+     <dl>
+      <div>
+       <dt>
+        Arabic
+       </dt>
+       <dd>
+        Spoken language
+       </dd>
+      </div>
+      <div>
+       <dt>
+        French
+       </dt>
+       <dd>
+        Spoken language
+       </dd>
+      </div>
+      <div>
+       <dt>
+        English
+       </dt>
+       <dd>
+        IELTS Academic &middot; Overall 6.5
+       </dd>
+      </div>
+      <div>
+       <dt>
+        German
+       </dt>
+       <dd>
+        Goethe-Zertifikat B2
+       </dd>
+      </div>
+     </dl>
+    </div>
+   </section>
+   <section aria-labelledby="contact-title" class="section contact" id="contact">
+    <p class="eyebrow">
+     Contact
+    </p>
+    <h2 id="contact-title">
+     Let&rsquo;s talk about what comes next.
+    </h2>
+    <p>
+     For questions about my projects, graduate study or opportunities to build and learn together.
+    </p>
+    <div class="actions">
+     <a class="button primary" href="mailto:sohaybaboudar@gmail.com">
+      sohaybaboudar@gmail.com
+     </a>
+     <a class="button" href="https://github.com/Sohaybherr">
+      GitHub profile
+     </a>
+    </div>
+   </section>
   </main>
-<button id="toTopBtn" class="to-top-btn" aria-label="Back to top">↑</button>
-  <script src="script.js"></script>
-</body>
+  <footer class="wrap">
+   <span>
+    &copy;
+    <span id="year">
+     2026
+    </span>
+    Sohayb Aboudar
+   </span>
+   <span>
+    Built with HTML, CSS & JavaScript.
+   </span>
+   <a href="#home">
+    Back to top
+   </a>
+  </footer>
+ </body>
 </html>
